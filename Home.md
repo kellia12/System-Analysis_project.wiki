@@ -10,12 +10,11 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion]![71501369424__00EFFC10-83B5-440E-9A80-94EB8CF96856](https://github.com/kellia12/System-Analysis_project/assets/70824818/e887f0e6-1c1e-49b5-ae0e-e18a6ca2ff7d)
-
+![IMG_4310](https://github.com/kellia12/System-Analysis_project/assets/70824818/d9e15b7f-f103-41d3-99f8-005675e37c20)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
-A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
+The essential function of the academic and plan of study pages is to allow a students to see an overview of the courses for their major for the 4 years and some career path they can take with chosen major.
 1. Enter them here based on your notes
 2. From Monday's class
 
