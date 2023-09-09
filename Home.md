@@ -22,9 +22,12 @@ The essential function of the academic and plan of study pages is to allow a stu
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-All the pages, we change all the pages due to the different screen size, they can now all be accessed from a drop down menu on the left
+All the pages, we change all the pages due to the different screen size, they can now all be accessed from a drop down menu on the left side.
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+Academics page: we moved it to the drop down menu on the left which has more options under it to choose from.
+
+
+The required courses: we choose put all the courses on the page instead of downloading the document to view them.
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
@@ -33,11 +36,11 @@ Here we list any items removed due to space restrictions and why they were ("not
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
 1. Homepage
-      * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
+      * Due to the small screen size we kept the essential parts that would help students, parents and staff navigate the page easily 
 2. Academics
       * To make it easier to maintain, the tab based menu was removed and replaced with a dropdown selector.
 3. Plan of Study:
-      * The header was added and menu - consider removing header on this page to make it easier to read.
+      * we put all the required courses on the website instead of having the user download the file to be able to view it.
 
 No other items were removed from the initial mockup.
 
