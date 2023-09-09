@@ -15,12 +15,14 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 The essential function of the academic and plan of study pages is to allow a students to see an overview of the courses for their major for the 4 years and some career path they can take with chosen major.
-1. Enter them here based on your notes
-2. From Monday's class
+1. Homepage- this the landing page which can be used by new or returning students, it has direct links to apply and scheduling a tour of the school which can be friendly to new students on the page. 
+2. Academic page: this page show all the programs at school, give options to look at majors, minors, certificates, dual degrees and grad options. 
+3. Accounting: this page comes after choosing your major, I chose accounting, and it gives an overview of what acounting entails, some career paths if you study it and some credential you can get for this major.
+4. Required courses: this page shows some classes that are required for your major how they go in order.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
+All the pages, we change all the pages due to the different screen size, they can now all be accessed from a drop down menu on the left
 
 If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
 
@@ -30,10 +32,12 @@ If the conversion is shown in the wireframe, make sure to reference it (_in the 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+1. Homepage
+      * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
+2. Academics
+      * To make it easier to maintain, the tab based menu was removed and replaced with a dropdown selector.
+3. Plan of Study:
+      * The header was added and menu - consider removing header on this page to make it easier to read.
 
 No other items were removed from the initial mockup.
 
