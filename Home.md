@@ -24,14 +24,14 @@ The essential function of the academic and plan of study pages is to allow a stu
 ## Changes made to convert functions
 All the pages, we change all the pages due to the different screen size, they can now all be accessed from a drop down menu on the left side.
 
-Academics page: we moved it to the drop down menu on the left which has more options under it to choose from.
+Academics page: we moved it to the drop down menu on the left, it has a dropdown menu to give the user more options on what they can choose.
 
 
 The required courses: we choose put all the courses on the page instead of downloading the document to view them.
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
-## Items removed from the homepage
+## Pages with Items added or removed
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
